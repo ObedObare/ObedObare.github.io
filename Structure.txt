@@ -1,0 +1,28 @@
+LuminaStudios/
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle/libs.versions.toml
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── res/values/strings.xml
+        ├── res/values/themes.xml
+        └── java/com/lumina/studios/
+            ├── MainActivity.kt
+            ├── navigation/LuminaNavigation.kt
+            ├── ui/theme/Color.kt
+            ├── ui/theme/Theme.kt
+            ├── ui/theme/Type.kt
+            ├── ui/components/BottomNavBar.kt
+            └── ui/screens/
+                ├── SplashScreen.kt
+                ├── OnboardingScreen.kt
+                ├── LoginScreen.kt
+                ├── DiscoverScreen.kt
+                ├── ProfileScreen.kt
+                ├── PortfolioScreen.kt
+                ├── BookingScreen.kt
+                ├── BookingsScreen.kt
+                ├── MessagesScreen.kt
+                └── DeliverablesScreen.kt

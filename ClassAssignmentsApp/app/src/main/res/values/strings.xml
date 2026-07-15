@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumina Studios</string>
+    <string name="tagline">Kenya\'s Premier Photography Platform</string>
+    <string name="currency_code">KES</string>
+    <string name="country">Kenya</string>
+</resources>

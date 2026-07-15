@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_surface">#1A1814</color>
+    <color name="deep_charcoal">#0F0E0C</color>
+    <color name="gold_amber">#D4A843</color>
+    <color name="soft_gold">#E8C44A</color>
+    <string name="app_name">Lumina Studios</string>
+    <string name="country">Kenya</string>
+    <string name="currency_code">KES</string>
+    <string name="tagline">Kenya\'s Premier Photography Platform</string>
+    <style name="Theme.LuminaStudios" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/deep_charcoal</item>
+        <item name="android:navigationBarColor">@color/card_surface</item>
+    </style>
+</resources>
